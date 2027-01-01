@@ -14,6 +14,13 @@ if you found this repository helpful please drop a star and tell your friends :)
 
 MY CHEATSHEETS ARE FREE TO USE! STOP UPLOADING IT TO STUDOCU (PLEASE DON'T PAY FOR THEM!!!) never thought i would be saying this
 
+# traffic
+
+repo traffic stats are collected daily by [github-repo-stats](https://github.com/jgehrcke/github-repo-stats) and stored in the [`github-repo-stats`](https://github.com/ngmhprogramming/cheatsheets/tree/github-repo-stats) branch.
+
+- [view the latest traffic report](https://ngmhprogramming.github.io/cheatsheets/ngmhprogramming/cheatsheets/latest-report/report.html) (requires GitHub Pages enabled on the `github-repo-stats` branch)
+- [raw data & history](https://github.com/ngmhprogramming/cheatsheets/tree/github-repo-stats)
+
 # contents
 
 | Module  | Semester | Title                                   | Resources                                                                                                                                                                                                                                                                                                                                                                                                                      |

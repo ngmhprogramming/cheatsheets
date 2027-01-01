@@ -1,0 +1,23 @@
+name: github-repo-stats
+
+on:
+  schedule:
+    # once per day, late UTC so the latest data point is meaningful
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  run-ghrs:
+    name: collect repo traffic stats
+    runs-on: ubuntu-latest
+    steps:
+      - name: run github-repo-stats
+        uses: jgehrcke/github-repo-stats@v1.4.2
+        with:
+          # token needs push access to this repo + access to the traffic API
+          ghtoken: ${{ secrets.GHRS_GITHUB_API_TOKEN }}
+          # GitHub Pages URL for the data branch (used for report links)
+          ghpagesprefix: https://ngmhprogramming.github.io/cheatsheets
